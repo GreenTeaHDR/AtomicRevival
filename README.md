@@ -1,6 +1,6 @@
 # Atomic Revival
 
-**A remaster of the game that we know.**
+**A remaster of the game we know.**
 
 ## Introduction
 
